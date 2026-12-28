@@ -1,87 +1,28 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>GastroTourism UZ — Путеводитель по автомаршрутам, региональной кухне и путешествиям по Узбекистану</title>
 <meta name="description" content="Практический путеводитель по гастрономическим маршрутам Узбекистана: трасса M39, Чарвак и Чимган, перевал Камчик, региональные школы плова и базары Ташкента.">
 <link rel="canonical" href="https://gastrotourism.uz/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="GastroTourism UZ — Путеводитель по автомаршрутам, региональной кухне и путешествиям по Узбекистану">
-<meta property="og:description" content="Практический путеводитель по гастрономическим маршрутам Узбекистана: трасса M39, Чарвак и Чимган, перевал Камчик, региональные школы плова и базары Ташкента.">
-<meta property="og:url" content="https://gastrotourism.uz/">
-<meta property="og:site_name" content="GastroTourism.uz">
-<meta property="og:locale" content="ru_RU">
-<style>
-body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#fdf8f3;color:#2c1e16;line-height:1.72;}
-*{box-sizing:border-box}
-.container{max-width:920px;margin:0 auto;padding:0 22px;}
-.site-head{background:#7c2d12;color:#fef3c7;padding:20px 0;border-bottom:4px solid #d97706;}
-.head-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
-.brand{color:#fff;text-decoration:none;font-size:24px;font-weight:700;letter-spacing:.02em;}
-.main-nav{display:flex;flex-wrap:wrap;gap:16px;}
-.main-nav a{color:#fde68a;text-decoration:none;font-family:system-ui,sans-serif;font-size:14px;}
-.main-nav a:hover{color:#fff;text-decoration:underline;}
-.hero-box{padding:30px 0 22px;border-bottom:1px solid #ead8c5;margin-bottom:26px;}
-.hero-box h1{margin:0 0 12px;font-size:31px;color:#7c2d12;line-height:1.25;}
-.hero-box p{margin:0 0 10px;color:#574034;font-size:16px;}
-.sec-title{font-size:22px;color:#7c2d12;margin:20px 0 14px;}
-.feed{display:flex;flex-direction:column;gap:18px;margin-bottom:32px;}
-.post-card{background:#fff;padding:24px 26px;border-radius:10px;border:1px solid #eeddcc;}
-.meta{font-family:system-ui,sans-serif;font-size:12px;color:#b45309;font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin-bottom:6px;}
-.post-card h2{margin:0 0 10px;font-size:21px;line-height:1.35;}
-.post-card h2 a{color:#2c1e16;text-decoration:none;}
-.post-card h2 a:hover{color:#7c2d12;text-decoration:underline;}
-.post-card p{margin:0 0 12px;color:#574034;font-size:15px;}
-.read-more{font-family:system-ui,sans-serif;color:#9a3412;font-weight:700;text-decoration:none;font-size:14px;}
-.read-more:hover{text-decoration:underline;}
-.guide-note{background:#fff7ed;border:1px solid #fed7aa;border-left:4px solid #d97706;padding:22px 26px;border-radius:10px;margin-bottom:38px;}
-.guide-note h2{margin:0 0 10px;font-size:20px;color:#7c2d12;}
-.guide-note p{margin:0 0 10px;font-size:15px;color:#4a352a;}
-.article-wrap{max-width:780px;margin:26px auto 48px;}
-.crumbs{font-family:system-ui,sans-serif;font-size:13px;color:#8c6d5a;margin-bottom:14px;}
-.crumbs a{color:#9a3412;text-decoration:none;}
-.full-article{background:#fff;padding:34px;border-radius:10px;border:1px solid #eeddcc;}
-.full-article h1{margin:0 0 16px;font-size:29px;color:#7c2d12;line-height:1.25;}
-.full-article h2{margin:24px 0 10px;font-size:21px;color:#9a3412;}
-.full-article p{margin:0 0 14px;font-size:16px;}
-.full-article ul{margin:8px 0 16px 22px;}
-.full-article li{margin-bottom:8px;font-size:16px;}
-.full-article a{color:#9a3412;}
-.svg-box{background:#fdf8f3;border:1px solid #ead8c5;border-radius:8px;padding:14px;margin:18px 0;text-align:center;}
-.svg-box figcaption{font-family:system-ui,sans-serif;font-size:12px;color:#7c5c48;margin-top:8px;}
-.author-box{background:#fff7ed;border-left:3px solid #7c2d12;padding:12px 16px;margin-top:22px;font-family:system-ui,sans-serif;font-size:13px;color:#574034;border-radius:4px;}
-.related-box{background:#fff7ed;border:1px solid #fed7aa;padding:20px 24px;border-radius:10px;margin-top:24px;}
-.related-box h3{margin:0 0 10px;font-size:17px;color:#7c2d12;}
-.related-box ul{margin:0;padding-left:18px;}
-.related-box li{margin-bottom:6px;font-size:15px;}
-.related-box a{color:#9a3412;text-decoration:none;}
-.related-box a:hover{text-decoration:underline;}
-.site-foot{background:#2c1e16;color:#d6c4b8;padding:22px 0;font-family:system-ui,sans-serif;font-size:13px;}
-.foot-in{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;}
-.fnav a{color:#fde68a;text-decoration:none;margin-left:14px;}
-.fnav a:hover{color:#fff;text-decoration:underline;}
-@media(max-width:640px){.full-article{padding:22px}.hero-box h1{font-size:25px}}
-
-</style>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "GastroTourism.uz",
-  "url": "https://gastrotourism.uz/",
-  "email": "editorial@gastrotourism.uz"
-}
-</script>
+<link rel="stylesheet" href="/assets/theme.css">
 </head>
 <body>
-<header class="site-head"><div class="container head-inner"><a class="brand" href="/">GastroTourism UZ</a><nav class="main-nav"><a href="/">Главная</a><a href="/avtomarshrut-tashkent-samarkand-buhara.html">Автомаршруты</a><a href="/plov-regionov-uzbekistana.html">Кухня</a><a href="/bazary-tashkenta-chorsu-alayskiy.html">Базары</a><a href="/about/">О проекте</a><a href="/contacts/">Контакты</a></nav></div></header>
-<main class="container">
-  <section class="hero-box"><h1>Гастрономические маршруты и региональная кухня Узбекистана</h1><p>GastroTourism UZ — авторский путеводитель для самостоятельных путешественников, которые открывают Узбекистан через локальную кухню, горные дороги и живые традиции восточных базаров. Вместо общих туристических буклетов мы собираем прикладные наблюдения: во сколько лучше выезжать из Ташкента на трассу M39, как меняется вкус плова от Ферганской долины до Бухары и какие продукты стоит искать на Чорсу, Алайском и Мирабадском рынках.</p><p>Автомобильные поездки между историческими городами и горными ущельями позволяют увидеть страну без привязки к расписанию экскурсионных автобусов. Придорожные чайханы, семейные форелевые хозяйства по дороге к Чарваку, гончарные дворики Риштана и утренние тандыры Джизака становятся полноценной частью путешествия по стране.</p></section>
-  <h2 class="sec-title">Свежие маршруты и гиды</h2>
-  <section class="feed"><article class="post-card"><div class="meta">Автопутешествия · 2026-12-07</div><h2><a href="/avtomarshrut-tashkent-samarkand-buhara.html">Автомаршрут Ташкент — Самарканд — Бухара: где остановиться поесть по дороге</a></h2><p>Практический гид для тех, кто едет по трассе M39 и M37 на машине: лучшие остановки с тандырной самсой, самаркандским пловом и чаем.</p><a class="read-more" href="/avtomarshrut-tashkent-samarkand-buhara.html">Читать материал →</a></article><article class="post-card"><div class="meta">Маршруты · 2026-09-23</div><h2><a href="/gory-chimgan-charvak-vyhodnye.html">Поездка на Чарвак и Чимган на выходные: дорога, перевалы и кухня</a></h2><p>Что учесть перед выездом в горы Бостанлыкского района из Ташкента в разное время года и где пробовать свежую форель и казан-кабоб.</p><a class="read-more" href="/gory-chimgan-charvak-vyhodnye.html">Читать материал →</a></article><article class="post-card"><div class="meta">Кухня · 2026-07-11</div><h2><a href="/plov-regionov-uzbekistana.html">Пять разных пловов Узбекистана: чем ташкентский отличается от ферганского и бухарского</a></h2><p>Разбираем главные региональные стили национального блюда: сорта риса, выбор масла, порядок закладки продуктов и традиции подачи.</p><a class="read-more" href="/plov-regionov-uzbekistana.html">Читать материал →</a></article><article class="post-card"><div class="meta">Автопутешествия · 2026-04-05</div><h2><a href="/ferganskaya-dolina-pereval-kamchik.html">Через перевал Камчик в Ферганскую долину: гайд для путешественников</a></h2><p>Как подготовиться к автомобильной поездке через главный горный перевал страны и что попробовать в Коканде, Маргилане и Андижане.</p><a class="read-more" href="/ferganskaya-dolina-pereval-kamchik.html">Читать материал →</a></article><article class="post-card"><div class="meta">Город · 2025-11-18</div><h2><a href="/bazary-tashkenta-chorsu-alayskiy.html">Гастрономическая прогулка по базарам Ташкента: Чорсу, Алайский и Мирабадский</a></h2><p>За какими продуктами и блюдами идти на каждый из трёх главных рынков столицы и в какие часы лучше приходить за покупками.</p><a class="read-more" href="/bazary-tashkenta-chorsu-alayskiy.html">Читать материал →</a></article></section>
-  <section class="guide-note"><h2>Как планировать гастрономическую поездку по стране</h2><p>Главный секрет успешного гастромаршрута в Узбекистане — уважение к ритму местных кухонь. Обеденный плов в известных центрах готовят к строгому времени, самые ароматные лепёшки снимают со стенок тандыра утром, а горные перевалы безопаснее проходить в светлое время суток с запасом питьевой воды и проверенными тормозами.</p><p>Ниже собраны пять подробных гидов с картами-схемами остановок и сезонными советами для поездок в любое время года. Подробности о работе редакции, обратной связи и правилах сайта доступны в разделах «О проекте», «Контакты» и «Политика конфиденциальности».</p></section>
-</main>
-<footer class="site-foot"><div class="container foot-in"><span>© 2025–2026 GastroTourism.uz — Журнал о путешествиях и региональной кухне Узбекистана.</span><div class="fnav"><a href="/about/">О проекте</a><a href="/contacts/">Контакты</a><a href="/privacy/">Политика конфиденциальности</a></div></div></footer>
+<header class="gas-hdr">
+  <div class="gas-shell gas-hdrin">
+    <a class="gas-logo" href="/">GastroTourism UZ</a>
+    <nav class="gas-nav"><a href="/">Главная</a><a href="/spravka/">О проекте</a><a href="/svyaz/">Контакты</a></nav>
+  </div>
+</header>
+<div class="gas-shell">
+<section class="gas-banner"><h1>Гастрономические маршруты и региональная кухня Узбекистана</h1><p>Практический путеводитель по гастрономическим маршрутам Узбекистана: трасса M39, Чарвак и Чимган, перевал Камчик, региональные школы плова и базары Ташкента.</p><img class="gas-bpic" src="/uploads/2026/gastrotourism-1.webp" alt="GastroTourism UZ" width="1080" height="720"></section><main class="gas-body"><section class="gas-items"><article class="gas-entry"><a href="/avtomarshrut-tashkent-samarkand-buhara.html"><img class="gas-thumb" src="/uploads/2026/gastrotourism-2.webp" alt="Автомаршрут Ташкент — Самарканд — Бухара: где остановиться поесть по д" loading="lazy"></a><h2><a href="/avtomarshrut-tashkent-samarkand-buhara.html">Автомаршрут Ташкент — Самарканд — Бухара: где остановиться поесть по дороге</a></h2><div class="gas-info">Ольга Кузнецова · 2 декабря 2026</div><p>Автопутешествия · 2026-12-07 · Малика Юсупова Ранний выезд позволяет пройти придорожные участки без заторов и успеть к свежему обеденному казану. Путешествие на авто…</p><a class="gas-more" href="/avtomarshrut-tashkent-samarkand-buhara.html">Открыть материал →</a></article><article class="gas-entry"><a href="/bazary-tashkenta-chorsu-alayskiy.html"><img class="gas-thumb" src="/uploads/2026/gastrotourism-3.webp" alt="Гастрономическая прогулка по базарам Ташкента: Чорсу, Алайский и Мираб" loading="lazy"></a><h2><a href="/bazary-tashkenta-chorsu-alayskiy.html">Гастрономическая прогулка по базарам Ташкента: Чорсу, Алайский и Мирабадский</a></h2><div class="gas-info">Шерзод Ташматов · 22 ноября 2026</div><p>Город · 2025-11-18 · Малика Юсупова Утренние часы гарантируют максимальный выбор свежей продукции и комфортную температуру под куполами. Восточный базар в Ташкенте —…</p><a class="gas-more" href="/bazary-tashkenta-chorsu-alayskiy.html">Открыть материал →</a></article><article class="gas-entry"><a href="/ferganskaya-dolina-pereval-kamchik.html"><img class="gas-thumb" src="/uploads/2026/gastrotourism-1.webp" alt="Через перевал Камчик в Ферганскую долину: гайд для путешественников" loading="lazy"></a><h2><a href="/ferganskaya-dolina-pereval-kamchik.html">Через перевал Камчик в Ферганскую долину: гайд для путешественников</a></h2><div class="gas-info">Камола Юсупова · 14 ноября 2026</div><p>Автопутешествия · 2026-04-05 · Малика Юсупова Кольцевой маршрут по долине удобно разбить на два дня с ночёвкой в Фергане или Коканде. Перевал Камчик через Курамински…</p><a class="gas-more" href="/ferganskaya-dolina-pereval-kamchik.html">Открыть материал →</a></article><article class="gas-entry"><a href="/gory-chimgan-charvak-vyhodnye.html"><img class="gas-thumb" src="/uploads/2026/gastrotourism-2.webp" alt="Поездка на Чарвак и Чимган на выходные: дорога, перевалы и кухня" loading="lazy"></a><h2><a href="/gory-chimgan-charvak-vyhodnye.html">Поездка на Чарвак и Чимган на выходные: дорога, перевалы и кухня</a></h2><div class="gas-info">Ольга Кузнецова · 5 ноября 2026</div><p>Маршруты · 2026-09-23 · Малика Юсупова Перепад высот почти на 1 800 метров меняет температуру на 8–12 °C по сравнению с городом. Всего в 80–90 километрах к северо-во…</p><a class="gas-more" href="/gory-chimgan-charvak-vyhodnye.html">Открыть материал →</a></article><article class="gas-entry"><a href="/plov-regionov-uzbekistana.html"><img class="gas-thumb" src="/uploads/2026/gastrotourism-3.webp" alt="Пять разных пловов Узбекистана: чем ташкентский отличается от ферганск" loading="lazy"></a><h2><a href="/plov-regionov-uzbekistana.html">Пять разных пловов Узбекистана: чем ташкентский отличается от ферганского и бухарского</a></h2><div class="gas-info">Шерзод Ташматов · 16 ноября 2026</div><p>Кухня · 2026-07-11 · Малика Юсупова Выбор сорта риса и способ перемешивания в казане задают характер блюда в каждом регионе. За пределами страны узбекский плов часто…</p><a class="gas-more" href="/plov-regionov-uzbekistana.html">Открыть материал →</a></article><article class="gas-entry"><a href="/voprosy-i-otvety/"><img class="gas-thumb" src="/uploads/2026/gastrotourism-1.webp" alt="Частые вопросы (FAQ)" loading="lazy"></a><h2><a href="/voprosy-i-otvety/">Частые вопросы (FAQ)</a></h2><div class="gas-info">Камола Юсупова · 18 октября 2026</div><p>В этом разделе собраны ответы на вопросы, которые чаще всего задают читатели GastroTourism UZ . Мы обновляем подборку по мере изменения практики и нормативных требов…</p><a class="gas-more" href="/voprosy-i-otvety/">Открыть материал →</a></article><article class="gas-entry"><a href="/slovar-terminov/"><img class="gas-thumb" src="/uploads/2026/gastrotourism-2.webp" alt="Словарь основных терминов" loading="lazy"></a><h2><a href="/slovar-terminov/">Словарь основных терминов</a></h2><div class="gas-info">Ольга Кузнецова · 8 ноября 2026</div><p>Чтобы материалы GastroTourism UZ читались легко даже без специальной подготовки, мы собрали базовые понятия и рабочие термины в единый справочник. Термин Простое объ…</p><a class="gas-more" href="/slovar-terminov/">Открыть материал →</a></article></section></main>
+</div>
+<footer class="gas-bottom">
+  <div class="gas-shell gas-botin">
+    <div>© 2026 GastroTourism UZ</div>
+    <div class="gas-botnav"><a href="/">Главная</a><a href="/spravka/">О проекте</a><a href="/svyaz/">Контакты</a><a href="/usloviya/">Политика</a></div>
+  </div>
+</footer>
 </body>
 </html>
